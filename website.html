@@ -1,0 +1,374 @@
+<!-- growtogo.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GrowToGo Project</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+:root{
+    --bg:#050505;
+    --card:#0f0f0f;
+    --text:#ffffff;
+    --gray:#9b9b9b;
+    --accent:#c7ff00;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Arial, Helvetica, sans-serif;
+    overflow-x:hidden;
+}
+
+/* SCROLL */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* HERO */
+
+.project-hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:100px 5%;
+    position:relative;
+}
+
+.project-hero::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:radial-gradient(circle,var(--accent),transparent 70%);
+    opacity:.08;
+    filter:blur(100px);
+    animation:blob 10s infinite ease-in-out;
+}
+
+@keyframes blob{
+
+    0%{
+        transform:translate(0,0);
+    }
+
+    50%{
+        transform:translate(100px,-50px);
+    }
+
+    100%{
+        transform:translate(0,0);
+    }
+
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+    width:100%;
+    max-width:1400px;
+}
+
+/* TEXT */
+
+.project-title{
+    font-size:90px;
+    line-height:1;
+    margin-bottom:30px;
+    font-weight:900;
+}
+
+.project-title span{
+    color:var(--accent);
+}
+
+.project-description{
+    color:var(--gray);
+    font-size:18px;
+    line-height:1.8;
+    max-width:550px;
+    margin-bottom:40px;
+}
+
+.project-btn{
+    display:inline-block;
+    padding:16px 35px;
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+    transition:.4s;
+}
+
+.project-btn:hover{
+    background:var(--accent);
+    color:black;
+    transform:translateY(-5px);
+}
+
+/* IMAGE */
+
+.hero-image{
+    position:relative;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:550px;
+    border-radius:25px;
+    transform:rotate(-6deg);
+    transition:1s;
+    box-shadow:0 30px 60px rgba(0,0,0,.6);
+}
+
+.hero-image img:hover{
+    transform:rotate(0deg) scale(1.03);
+}
+
+/* SECTION */
+
+.showcase{
+    padding:120px 5%;
+}
+
+.showcase-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    margin-bottom:30px;
+}
+
+.showcase-card{
+    background:var(--card);
+    border:1px solid rgba(255,255,255,.05);
+    overflow:hidden;
+    border-radius:30px;
+    position:relative;
+    transition:.5s;
+}
+
+.showcase-card:hover{
+    transform:translateY(-10px);
+}
+
+.showcase-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:1s;
+}
+
+.showcase-card:hover img{
+    transform:scale(1.05);
+}
+
+/* LARGE CARD */
+
+.large-card{
+    height:700px;
+}
+
+.medium-card{
+    height:400px;
+}
+
+/* INFO SECTION */
+
+.project-info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+    margin-top:120px;
+}
+
+.info-text h2{
+    font-size:60px;
+    margin-bottom:25px;
+}
+
+.info-text p{
+    color:var(--gray);
+    line-height:1.8;
+    font-size:18px;
+}
+
+.info-image img{
+    width:100%;
+    border-radius:30px;
+}
+
+/* ANIMATION */
+
+.fade-up{
+    opacity:0;
+    transform:translateY(80px);
+    transition:1s;
+}
+
+.fade-up.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .hero-grid,
+    .project-info,
+    .showcase-grid{
+        grid-template-columns:1fr;
+    }
+
+    .project-title{
+        font-size:60px;
+    }
+
+    .info-text h2{
+        font-size:45px;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="project-hero">
+
+    <div class="hero-grid fade-up">
+
+        <div>
+
+            <h1 class="project-title">
+                Grow<span>ToGo</span>
+            </h1>
+
+            <p class="project-description">
+                Modern adaptive website with smooth animations,
+                responsive layout and futuristic UI design.
+                Built for showcasing creative digital products
+                and startup ideas.
+            </p>
+
+            <a href="https://k1s1l.github.io/web-site/" class="project-btn">
+                View Project
+            </a>
+
+        </div>
+
+       <div class="hero-image">
+
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1400&auto=format&fit=crop" alt="Coffee Website">
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- SHOWCASE -->
+
+<section class="showcase">
+
+    <div class="showcase-grid fade-up">
+
+        <div class="showcase-card medium-card">
+
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+       <div class="showcase-card medium-card">
+
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+    </div>
+
+   <div class="showcase-card large-card fade-up">
+
+    <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1600&auto=format&fit=crop">
+
+</div>
+
+    <!-- INFO -->
+
+    <div class="project-info fade-up">
+
+    <div class="info-image">
+
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+        <div class="info-text">
+
+            <h2>
+                Creative
+                Experience
+            </h2>
+
+            <p>
+               This is a collaborative website project for a coffee shop brand.
+My role was Analyst — I analyzed project tasks, helped improve the structure of the website, reviewed ideas with the team leader.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+/* SCROLL ANIMATION */
+
+const observer = new IntersectionObserver((entries)=>{
+
+    entries.forEach(entry=>{
+
+        if(entry.isIntersecting){
+
+            entry.target.classList.add('active');
+
+        }
+
+    });
+
+},{
+    threshold:.2
+});
+
+document.querySelectorAll('.fade-up').forEach(el=>{
+
+    observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>

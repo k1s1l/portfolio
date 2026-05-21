@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="GrowToGo Project" data-ua="Проєкт GrowToGo">Проєкт GrowToGo</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --card: #0f0f0f;
+            --text: #ffffff;
+            --gray: #9b9b9b;
+            --accent: #c7ff00;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+            padding-top: 80px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER & NAVIGATION */
+        .project-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 80px;
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 5%;
+        }
+
+        .back-btn {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .back-btn:hover {
+            color: var(--accent);
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--text);
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn:hover {
+            background: var(--accent);
+            color: #000;
+            border-color: var(--accent);
+        }
+
+        /* HERO */
+        .project-hero {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 5%;
+            position: relative;
+        }
+
+        .project-hero::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, var(--accent), transparent 70%);
+            opacity: .08;
+            filter: blur(100px);
+            animation: blob 10s infinite ease-in-out;
+        }
+
+        @keyframes blob {
+            0% { transform: translate(0, 0); }
+            50% { transform: translate(100px, -50px); }
+            100% { transform: translate(0, 0); }
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            width: 100%;
+            max-width: 1400px;
+        }
+
+        /* TEXT */
+        .project-title {
+            font-size: 90px;
+            line-height: 1;
+            margin-bottom: 30px;
+            font-weight: 900;
+        }
+
+        .project-title span {
+            color: var(--accent);
+        }
+
+        .project-description {
+            color: var(--gray);
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 550px;
+            margin-bottom: 40px;
+        }
+
+        .project-btn {
+            display: inline-block;
+            padding: 16px 35px;
+            border: 1px solid rgba(255, 255, 255, .1);
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            transition: .4s;
+        }
+
+        .project-btn:hover {
+            background: var(--accent);
+            color: black;
+            transform: translateY(-5px);
+        }
+
+        /* IMAGE */
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 550px;
+            border-radius: 25px;
+            transform: rotate(-6deg);
+            transition: 1s;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, .6);
+        }
+
+        .hero-image img:hover {
+            transform: rotate(0deg) scale(1.03);
+        }
+
+        /* SECTION */
+        .showcase {
+            padding: 120px 5%;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .showcase-card {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, .05);
+            overflow: hidden;
+            border-radius: 30px;
+            position: relative;
+            transition: .5s;
+        }
+
+        .showcase-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .showcase-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 1s;
+        }
+
+        .showcase-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .large-card {
+            height: 700px;
+        }
+
+        .medium-card {
+            height: 400px;
+        }
+
+        /* INFO SECTION */
+        .project-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            margin-top: 120px;
+        }
+
+        .info-text h2 {
+            font-size: 60px;
+            margin-bottom: 25px;
+        }
+
+        .info-text p {
+            color: var(--gray);
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+        .info-image img {
+            width: 100%;
+            border-radius: 30px;
+        }
+
+        /* NEXT PROJECT SECTION */
+        .next-project-container {
+            display: flex;
+            justify-content: center;
+            padding: 60px 5% 100px;
+        }
+
+        .next-project-btn {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px 40px;
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            color: var(--text);
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .next-project-btn:hover {
+            border-color: var(--accent);
+            box-shadow: 0 10px 40px rgba(199, 255, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .next-project-btn .arrow {
+            color: var(--accent);
+            transition: transform 0.4s ease;
+        }
+
+        .next-project-btn:hover .arrow {
+            transform: translateX(8px);
+        }
+
+        /* ANIMATION */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(80px);
+            transition: 1s;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* MOBILE */
+        @media(max-width: 900px) {
+            .hero-grid,
+            .project-info,
+            .showcase-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-title {
+                font-size: 60px;
+            }
+
+            .info-text h2 {
+                font-size: 45px;
+            }
+
+            .large-card {
+                height: 400px;
+            }
+
+            .next-project-btn {
+                font-size: 16px;
+                padding: 15px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER WITH TOGGLE -->
+    <header class="project-header">
+        <a href="index.html" class="back-btn" data-en="← Back to Portfolio" data-ua="← Назад до портфоліо">← Назад до портфоліо</a>
+        <button class="lang-btn" id="langToggle">ENG</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="project-hero">
+        <div class="hero-grid fade-up">
+            <div>
+                <h1 class="project-title">
+                    Grow<span>ToGo</span>
+                </h1>
+                <p class="project-description" 
+                   data-en="Modern adaptive website with smooth animations, responsive layout and futuristic UI design. Built for showcasing creative digital products and startup ideas."
+                   data-ua="Сучасний адаптивний вебсайт із плавними анімаціями, адаптивним макетом та футуристичним дизайном інтерфейсу. Створений для демонстрації креативних цифрових продуктів та стартап-ідей.">
+                    Сучасний адаптивний вебсайт із плавними анімаціями, адаптивним макетом та футуристичним дизайном інтерфейсу. Створений для демонстрації креативних цифрових продуктів та стартап-ідей.
+                </p>
+                <a href="https://github.io" class="project-btn" target="_blank" rel="noopener noreferrer"
+                   data-en="View Project" data-ua="Переглянути проєкт">
+                    Переглянути проєкт
+                </a>
+            </div>
+            <div class="hero-image">
+                <img src="growtogo1.jpg" alt="Coffee Website Showcase">
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section class="showcase">
+        <div class="showcase-grid fade-up">
+            <div class="showcase-card medium-card">
+                <img src="growtogo2.jpg" alt="Coffee Cup Detail">
+            </div>
+            <div class="showcase-card medium-card">
+                <img src="growtogo3.jpg" alt="Barista Crafting">
+            </div>
+        </div>
+
+        <div class="showcase-card large-card fade-up">
+            <img src="growtogo3.jpg"Coffee Shop Environment">
+        </div>
+
+        <!-- INFO -->
+        <div class="project-info fade-up">
+            <div class="info-image">
+                <img src="growtogo4.jpg" alt="Analysis and Teamwork">
+            </div>
+            <div class="info-text">
+                <h2 data-en="Creative Experience" data-ua="Творчий досвід">Творчий досвід</h2>
+                <p data-en="This is a collaborative website project for a coffee shop brand. My role was Analyst — I analyzed project tasks, helped improve the structure of the website, reviewed ideas with the team leader."
+                   data-ua="Це спільний проєкт вебсайту для бренду кав'ярні. Моя роль — аналітик. Я аналізував завдання проєкту, допомагав покращити структуру сайту, обговорював ідеї з тімлідом.">
+                    Це спільний проєкт вебсайту для бренду кав'ярні. Моя роль — аналітик. Я аналізував завдання проєкту, допомагав покращити структуру сайту, обговорював ідеї з тімлідом.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NAVIGATION TO NEXT SITE -->
+    <div class="next-project-container fade-up">
+        <a href="webstudio.html" class="next-project-btn">
+            <span data-en="Next Project: WEB-STUDIO" data-ua="Наступний проєкт: WEB-STUDIO">Наступний проєкт: WEB-STUDIO</span>
+            <span class="arrow">→</span>
+        </a>
+    </div>
+
+    <script>
+        /* SCROLL ANIMATION */
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.classList.add('active');
+                }
+            });
+        }, {
+            threshold: .2
+        });
+
+        document.querySelectorAll('.fade-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        /* MULTILANGUAGE LOGIC */
+        const langBtn = document.getElementById("langToggle");
+        let currentLang = "ua";
+
+        if (langBtn) {
+            langBtn.addEventListener("click", () => {
+                const elements = document.querySelectorAll("[data-en]");
+
+                if (currentLang === "ua") {
+                    elements.forEach(el => {
+                        el.textContent = el.getAttribute("data-en");
+                    });
+                    langBtn.textContent = "UA";
+                    currentLang = "en";
+                } else {
+                    elements.forEach(el => {
+                        el.textContent = el.getAttribute("data-ua");
+                    });
+                    langBtn.textContent = "ENG";
+                    currentLang = "ua";
+                }
+            });
+        }
+    </script>
+</body>
+</html>

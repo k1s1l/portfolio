@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Mykyta Kisil - Frontend Developer Portfolio" data-ua="Микита Кісіль - Портфоліо Frontend Розробника">Микита Кісіль - Портфоліо Frontend Розробника</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Стили для горизонтального отображения услуг в строку */
+        .services-row-grid {
+            display: flex;
+            gap: 2rem;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .services-row-grid .service-card {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 220px;
+        }
+        @media (max-width: 900px) {
+            .services-row-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">PORTFOLIO</div>
+            <button class="lang-btn" id="langToggle">ENG</button>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link" data-en="Home" data-ua="Головна">Головна</a>
+                <a href="#about" class="nav-link" data-en="About Me" data-ua="Про мене">Про мене</a>
+                <a href="#projects" class="nav-link" data-en="Projects" data-ua="Проєкти">Проєкти</a>
+                <a href="#services" class="nav-link" data-en="Services" data-ua="Послуги">Послуги</a>
+                <a href="#reviews" class="nav-link" data-en="Reviews" data-ua="Відгуки">Відгуки</a>
+                <a href="#stack" class="nav-link" data-en="Skills" data-ua="Навички">Навички</a>
+                <a href="#contact" class="nav-link" data-en="Contact" data-ua="Контакти">Контакти</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="section hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Креативный интерактивный стек вместо эмодзи -->
+                <!-- <div class="tech-badge-container">
+                    <span class="tech-badge badge-html">HTML5</span>
+                    <span class="tech-badge badge-css">CSS3</span>
+                    <span class="tech-badge badge-js">JavaScript</span>
+                </div> -->
+                
+                <h1 class="hero-title gradient-text" data-en="Creative Developer" data-ua="Креативний розробник">Креативний розробник</h1>
+                <p class="hero-subtitle" data-en="Hi, I'm Mykyta Kisil" data-ua="Привіт, я Микита Кісіль">Привіт, я Микита Кісіль</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-en="View Projects" data-ua="Переглянути проєкти">Переглянути проєкти</a>
+                    <a href="#contact" class="btn btn-secondary" data-en="Contact Me" data-ua="Зв'язатися зі мною">Зв'язатися зі мною</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text" data-en="About Me" data-ua="Про мене">Про мене</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-story glass-card">
+                    <h3 data-en="My Journey" data-ua="Мій шлях">Мій шлях</h3>
+                    <p data-en="I am an ambitious junior Frontend Developer specializing in creating modern, clean, and fully responsive websites using HTML, CSS, and JavaScript. I easily transform design concepts from Figma into working code. Having solid experience in team projects as an Analyst, I effectively build development logic and structural layouts. Highly motivated to grow professionally within the IT industry." 
+                       data-ua="Я амбітний Frontend розробник початківець, який спеціалізується на створенні сучасних, чистих та повністю адаптивних вебсайтів за допомогою HTML, CSS та JavaScript. Легко перетворюю дизайн-концепти з Figma на робочий код. Маючи впевнений досвід роботи в командних проєктах на позиції аналітика, я ефективно вибудовую логіку розробки та структуру інтерфейсів. Максимально мотивований професійно розвиватися в IT-індустрії.">
+                        Я амбітний Frontend розробник початківець, який спеціалізується на створенні сучасних, чистих та повністю адаптивних вебсайтів за допомогою HTML, CSS та JavaScript. Легко перетворюю дизайн-концепти з Figma на робочий код. Маючи впевнений досвід роботи в командних проєктах на позиції аналітика, я ефективно вибудовую логіку розробки та структуру інтерфейсів. Максимально мотивований професійно розвиватися в IT-індустрії.
+                    </p>
+                </div>
+
+                <div class="skills-section glass-card" id="stack">
+                    <h3 data-en="Skills & Expertise" data-ua="Навички та експертиза">Навички та експертиза</h3>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>HTML & CSS</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>JAVASCRIPT</span>
+                            <span>45%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="45"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>FIGMA</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text" data-en="My Work" data-ua="Мої роботи">Мої роботи</h2>
+                <p class="section-subtitle" data-en="Selected projects with modern UI, animation and frontend development" data-ua="Обрані проєкти із сучасним інтерфейсом, анімацією та фронтенд-розробкою">
+                    Обрані проєкти із сучасним інтерфейсом, анімацією та фронтенд-розробкою
+                </p>
+            </div>
+
+            <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- PROJECT 1 -->
+                <div class="project-card glass-card" data-category="web">
+                    <a href="growtogo.html" class="project-link" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-image" style="overflow: hidden; border-radius: 1rem; height: 200px;">
+                            <img src="growtogo1.jpg" alt="GrowToGo" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="project-content" style="padding-top: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                            <div class="project-icon">🚀</div>
+                            <h3 style="margin: 0.5rem 0;">GROWToGO</h3>
+                            <p style="flex-grow: 1;" 
+                               data-en="A modern responsive website designed for a city coffee shop chain to optimize online sales. Features pixel-perfect frontend development and smooth fluid animations." 
+                               data-ua="Сучасний адаптивний вебсайт, створений для міської мережі кав'ярень з метою оптимізації онлайн-продажів. Особливістю є чиста фронтенд-розробка та плавні анімації інтерфейсу.">
+                                Сучасний адаптивний вебсайт, створений для міської мережі кав'ярень з метою оптимізації онлайн-продажів. Особливістю є чиста фронтенд-розробка та плавні анімації інтерфейсу.
+                            </p>
+                            <div class="project-tags" style="margin-top: 1rem; display: flex; gap: 0.5rem;">
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">HTML</span>
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">CSS</span>
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">JS</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div class="project-card glass-card" data-category="web">
+                    <a href="barbershop.html" class="project-link" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-image" style="overflow: hidden; border-radius: 1rem; height: 200px;">
+                            <img src="barbershop1.jpg" alt="Barbershop" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="project-content" style="padding-top: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                            <div class="project-icon">🚀</div>
+                            <h3 style="margin: 0.5rem 0;">BARBERSHOP</h3>
+                            <p style="flex-grow: 1;" 
+                               data-en="A stylish team project for a premium barbershop. My role was Analyst—I performed competitive research, refined the UX structure, and implemented key interface optimization decisions." 
+                               data-ua="Стильний командний проєкт для преміального барбершопу. Моя роль — Аналітик. Я проводив дослідження конкурентів, вдосконалював UX-структуру та впроваджував рішення для оптимізації інтерфейсу.">
+                                Стильний командний проєкт для преміального барбершопу. Моя роль — Аналітик. Я проводив дослідження конкурентів, вдосконалював UX-структуру та впроваджував рішення для оптимізації інтерфейсу.
+                            </p>
+                            <div class="project-tags" style="margin-top: 1rem; display: flex; gap: 0.5rem;">
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">HTML</span>
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">CSS</span>
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">JS</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- PROJECT 3 -->
+                <div class="project-card glass-card" data-category="web">
+                    <a href="webstudio.html" class="project-link" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-image" style="overflow: hidden; border-radius: 1rem; height: 200px;">
+                            <img src="website1.png" alt="Web-Studio" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="project-content" style="padding-top: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                            <div class="project-icon">🚀</div>
+                            <h3 style="margin: 0.5rem 0;">WEB-STUDIO</h3>
+                            <p style="flex-grow: 1;" 
+                               data-en="A comprehensive studio web platform developed in a team environment. As the project Analyst, I translated business goals into tech specs and optimized the overall layout blueprint." 
+                               data-ua="Комплексна вебплатформа для студії, розроблена в команді. Як Аналітик проєкту, я перетворював бізнес-цілі на технічні вимоги та детально оптимізував загальну логіку розташування елементів.">
+                                Комплексна вебплатформа для студії, розроблена в команді. Як Аналітик проєкту, я перетворював бізнес-цілі на технічні вимоги та детально оптимізував загальну логіку розташування елементів.
+                            </p>
+                            <div class="project-tags" style="margin-top: 1rem; display: flex; gap: 0.5rem;">
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">HTML</span>
+                                <span class="tag" style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem;">CSS</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text" data-en="Services" data-ua="Послуги">Послуги</h2>
+                <p class="section-subtitle" data-en="What I can create for you" data-ua="Що я можу створити для вас">Що я можу створити для вас</p>
+            </div>
+
+            <div class="services-row-grid">
+                <div class="glass-card service-card">
+                    <h3 data-en="Landing Page" data-ua="Лендінг">Лендінг</h3>
+                    <p data-en="Modern responsive website" data-ua="Сучасний адаптивний вебсайт">Сучасний адаптивний вебсайт</p>
+                    <h4 class="service-price">$50 - $100</h4>
+                </div>
+
+                <div class="glass-card service-card featured" style="border-color: var(--primary-cyan);">
+                    <div class="popular-badge" style="color: var(--primary-cyan); font-weight: bold; font-size: 0.8rem; margin-bottom: 0.5rem;" data-en="Popular" data-ua="Популярно">Популярно</div>
+                    <h3 data-en="Portfolio Website" data-ua="Сайт-портфоліо">Сайт-портфоліо</h3>
+                    <p data-en="Personal or business portfolio" data-ua="Особисте або бізнес-портфоліо">Особисте або бізнес-портфоліо</p>
+                    <h4 class="service-price">$80 - $150</h4>
+                </div>
+
+                <div class="glass-card service-card">
+                    <h3 data-en="UI Design" data-ua="UI Дизайн">UI Дизайн</h3>
+                    <p data-en="Figma modern design" data-ua="Сучасний дизайн у Figma">Сучасний дизайн у Figma</p>
+                    <h4 class="service-price">$30 - $70</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text" data-en="Reviews" data-ua="Відгуки">Відгуки</h2>
+                <p class="section-subtitle" data-en="What clients say about me" data-ua="Що клієнти говорять про мене">Що клієнти говорять про мене</p>
+            </div>
+
+            <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                <div class="glass-card">
+                    <h3>John Smith</h3>
+                    <p data-en="“Great developer, very fast and clean work.”" data-ua="“Чудовий розробник, дуже швидка та чиста робота.”">“Чудовий розробник, дуже швидка та чиста робота.”</p>
+                </div>
+
+                <div class="glass-card">
+                    <h3>Anna Brown</h3>
+                    <p data-en="“Amazing UI design, modern and responsive.”" data-ua="“Дивовижний UI дизайн, сучасний та адаптивний.”">“Дивовижний UI дизайн, сучасний та адаптивний.”</p>
+                </div>
+
+                <div class="glass-card">
+                    <h3>Mark Lee</h3>
+                    <p data-en="“Highly recommended, very professional.”" data-ua="“Дуже рекомендую, справжній професіонал.”">“Дуже рекомендую, справжній професіонал.”</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text" data-en="Get in Touch" data-ua="Контакти">Контакти</h2>
+                <p class="section-subtitle" data-en="Have a project in mind? Let’s discuss how we can work together." data-ua="Маєте проєкт на думці? Давайте обговоримо, як ми можемо співпрацювати.">Маєте проєкт на думці? Давайте обговоримо, як ми можемо співпрацювати.</p>
+            </div>
+
+            <div class="contact-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: start;">
+                <!-- Форма отправки с использованием сервиса Web3Forms (получение писем на вашу почту) -->
+                <form class="contact-form glass-card" id="contactForm" action="https://web3forms.com" method="POST" style="display: flex; flex-direction: column; gap: 1.2rem;">
+                    <!-- Ваш персональный ключ Web3Forms -->
+                    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE">
+                    
+                    <h3 class="contact-title" data-en="Send a Message" data-ua="Надіслати повідомлення">Надіслати повідомлення</h3>
+
+                    <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <label data-en="Your Name" data-ua="Ваше ім'я">Ваше ім'я</label>
+                        <input type="text" name="name" placeholder="John Doe" required style="padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white;">
+                    </div>
+
+                    <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <label data-en="Email Address" data-ua="Email адреса">Email адреса</label>
+                        <input type="email" name="email" placeholder="john@example.com" required style="padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white;">
+                    </div>
+
+                    <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <label data-en="Subject" data-ua="Тема">Тема</label>
+                        <input type="text" name="subject" placeholder="Project Inquiry" style="padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white;">
+                    </div>
+
+                    <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <label data-en="Message" data-ua="Повідомлення">Повідомлення</label>
+                        <textarea name="message" rows="6" placeholder="Tell me about your project..." required style="padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; resize: vertical;"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" data-en="Send Message" data-ua="Надіслати повідомлення">
+                        Надіслати повідомлення
+                    </button>
+
+                    <div class="form-success" id="formSuccess" style="display: none; color: #06b6d4; text-align: center; margin-top: 0.5rem;" data-en="Message sent successfully ✓" data-ua="Повідомлення успішно надіслано ✓">
+                        Повідомлення успішно надіслано ✓
+                    </div>
+                </form>
+
+                <!-- INFO -->
+                <div class="contact-info" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <h3 class="contact-info-title" data-en="Contact Information" data-ua="Контактна інформація">Контактна інформація</h3>
+
+                    <!-- EMAIL -->
+                    <div class="contact-card glass-card" style="display: flex; gap: 1rem; align-items: center;">
+                        <div class="contact-card-icon email" style="font-size: 1.5rem;">📧</div>
+                        <div>
+                            <span style="font-size: 0.8rem; color: var(--text-gray);">Email</span>
+                            <h4 style="margin: 0; font-size: 1rem; word-break: break-all;">kisinikita5111@gmail.com</h4>
+                        </div>
+                    </div>
+
+                    <!-- PHONE -->
+                    <div class="contact-card glass-card" style="display: flex; gap: 1rem; align-items: center;">
+                        <div class="contact-card-icon phone" style="font-size: 1.5rem;">📞</div>
+                        <div>
+                            <span style="font-size: 0.8rem; color: var(--text-gray);" data-en="Phone" data-ua="Телефон">Телефон</span>
+                            <h4 style="margin: 0; font-size: 1rem;">+380 68 722 96 79</h4>
+                        </div>
+                    </div>
+
+                    <!-- LOCATION -->
+                    <div class="contact-card glass-card" style="display: flex; gap: 1rem; align-items: center;">
+                        <div class="contact-card-icon location" style="font-size: 1.5rem;">📍</div>
+                        <div>
+                            <span style="font-size: 0.8rem; color: var(--text-gray);" data-en="Location" data-ua="Локація">Локація</span>
+                            <h4 style="margin: 0; font-size: 1rem;" data-en="Ukraine, Zaporozhye" data-ua="Україна, Запоріжжя">Україна, Запоріжжя</h4>
+                        </div>
+                    </div>
+
+                    <!-- SOCIAL -->
+                    <div class="social-box glass-card" style="display: flex; flex-direction: column; gap: 1rem;">
+                        <h3 data-en="Follow Me" data-ua="Соцмережі">Соцмережі</h3>
+                        <div class="social-icons" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="#" class="social-icon" style="color: var(--primary-cyan); text-decoration: none;">Instagram</a>
+                            <a href="https://github.com" class="social-icon" target="_blank" style="color: var(--primary-cyan); text-decoration: none;">GitHub</a>
+                            <a href="https://discord.com" class="social-icon" target="_blank" style="color: var(--primary-cyan); text-decoration: none;">Discord</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="padding: 2rem 0; border-top: 1px solid var(--glass-border); margin-top: 5rem; text-align: center;">
+        <div class="container">
+            <p>&copy; 2026 Mykyta Kisil</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        /* INLINE MULTILANGUAGE INTERACTION FOR INDEX */
+        const langBtn = document.getElementById("langToggle");
+        let currentLang = "ua";
+
+        if (langBtn) {
+            langBtn.addEventListener("click", () => {
+                const elements = document.querySelectorAll("[data-en]");
+                if (currentLang === "ua") {
+                    elements.forEach(el => {
+                        if (el.tagName !== "INPUT" && el.tagName !== "TEXTAREA") {
+                            el.textContent = el.getAttribute("data-en");
+                        }
+                    });
+                    langBtn.textContent = "UA";
+                    currentLang = "en";
+                } else {
+                    elements.forEach(el => {
+                        if (el.tagName !== "INPUT" && el.tagName !== "TEXTAREA") {
+                            el.textContent = el.getAttribute("data-ua");
+                        }
+                    });
+                    langBtn.textContent = "ENG";
+                    currentLang = "ua";
+                }
+            });
+        }
+    </script>
+</body>
+</html>
